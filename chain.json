@@ -1,0 +1,58 @@
+[
+  {
+    "height": 0,
+    "data": "#0 Genesis | DeFi Research & Dev | 2019–2021",
+    "nonce": 260980,
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "000052035d67e72901856769143bb2841d03c095001c91fe17eb0998e7c6fbd5"
+  },
+  {
+    "height": 1,
+    "data": "#1 Colectomy | Co-founder · Engineer | 2021–2022",
+    "nonce": 49871,
+    "prev": "000052035d67e72901856769143bb2841d03c095001c91fe17eb0998e7c6fbd5",
+    "hash": "000039eee01e26b847e8a2f577d47b3a8c23ce3221db50944a31cd83cd8a190f"
+  },
+  {
+    "height": 2,
+    "data": "#2 TeleportDAO | Contracts & Research | ",
+    "nonce": 14475,
+    "prev": "000039eee01e26b847e8a2f577d47b3a8c23ce3221db50944a31cd83cd8a190f",
+    "hash": "00002a52f691bfbfa66ba6506ab82c1c293e80648b1450a4eacb5b7277aa2241"
+  },
+  {
+    "height": 3,
+    "data": "#3 CEX Labs | Blockchain Engineer | 2022–2025",
+    "nonce": 34636,
+    "prev": "00002a52f691bfbfa66ba6506ab82c1c293e80648b1450a4eacb5b7277aa2241",
+    "hash": "00000c0120669d7efbd84c0f603814c1f6be25129b1c7f125f0f7ce5503fb9fb"
+  },
+  {
+    "height": 4,
+    "data": "#4 FunDeSci | Tech Lead · Contracts | 2023–2025",
+    "nonce": 46123,
+    "prev": "00000c0120669d7efbd84c0f603814c1f6be25129b1c7f125f0f7ce5503fb9fb",
+    "hash": "0000641a5f9a23e657f77a871d91a4ffc0b6e0161839674c292d3300678cbb47"
+  },
+  {
+    "height": 5,
+    "data": "#5 Inframarkets | Full-Stack · Solana | ",
+    "nonce": 103505,
+    "prev": "0000641a5f9a23e657f77a871d91a4ffc0b6e0161839674c292d3300678cbb47",
+    "hash": "00004b0cc0f2f7bdb64d109d57b7d0c569da6717a8cc35a67e6afc5a5c64fd69"
+  },
+  {
+    "height": 6,
+    "data": "#6 Soundness Labs | Rust · ZKP Systems | ",
+    "nonce": 47556,
+    "prev": "00004b0cc0f2f7bdb64d109d57b7d0c569da6717a8cc35a67e6afc5a5c64fd69",
+    "hash": "00002a594e9c76c96b4a3e7cf699e58b96c98c6c0280191ddb35f56775bf5274"
+  },
+  {
+    "height": 7,
+    "data": "#7 Stealth | Founder · AI Agents | now",
+    "nonce": 7657,
+    "prev": "00002a594e9c76c96b4a3e7cf699e58b96c98c6c0280191ddb35f56775bf5274",
+    "hash": "000081cb74f742f4d5bb021ed752b3861e2fa46b8143c283aebf0b375cff72f8"
+  }
+]
